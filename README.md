@@ -22,3 +22,6 @@ Uploads local commits to a remote repository.
 ## Learning Summary
 
 I practised creating a repository, tracking changes, making commits, and pushing code to GitHub.
+# Git Practice
+
+This repository is created to practise Git and GitHub.
