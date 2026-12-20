@@ -25,3 +25,5 @@ I practised creating a repository, tracking changes, making commits, and pushing
 # Git Practice
 
 This repository is created to practise Git and GitHub.
+##local development
+open index.html in you browser
