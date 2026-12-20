@@ -7,3 +7,6 @@ I created this file locally as well as this repository
 - Learn Git commands.
 - Understand version control.
 - Practise GitHub.
+## Git Commands
+
+This section contains commonly used Git commands.
