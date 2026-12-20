@@ -2,3 +2,8 @@
 
 This repository is for practising Git and GitHub.
 I created this file locally as well as this repository
+## Goals
+
+- Learn Git commands.
+- Understand version control.
+- Practise GitHub.
