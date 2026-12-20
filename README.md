@@ -16,3 +16,6 @@ Stages changes for the next commit.
 ### git commit
 
 Saves staged changes in the repository history.
+### git push
+
+Uploads local commits to a remote repository.
