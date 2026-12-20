@@ -1,3 +1,3 @@
 #demo2
 
-some text
+This repository is for practising Git and GitHub.
