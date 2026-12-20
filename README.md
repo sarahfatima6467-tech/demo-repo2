@@ -19,3 +19,6 @@ Saves staged changes in the repository history.
 ### git push
 
 Uploads local commits to a remote repository.
+## Learning Summary
+
+I practised creating a repository, tracking changes, making commits, and pushing code to GitHub.
