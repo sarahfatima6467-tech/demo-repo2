@@ -13,3 +13,6 @@ This section contains commonly used Git commands.
 ### git add
 
 Stages changes for the next commit.
+### git commit
+
+Saves staged changes in the repository history.
