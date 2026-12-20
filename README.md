@@ -10,3 +10,6 @@ I created this file locally as well as this repository
 ## Git Commands
 
 This section contains commonly used Git commands.
+### git add
+
+Stages changes for the next commit.
